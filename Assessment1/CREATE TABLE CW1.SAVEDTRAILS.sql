@@ -1,0 +1,7 @@
+CREATE TABLE CW1.SAVEDTRAILS (
+    TrailID VARCHAR(64) NOT NULL,
+    Username VARCHAR(40) NOT NULL,
+    CONSTRAINT pk_Savedtrails PRIMARY KEY (TrailID, Username),
+    CONSTRAINT fk_Savedtrails_Trail FOREIGN KEY (TrailID) REFERENCES CW1.TRAILS(TrailID),
+    CONSTRAINT fk_Savedtrails_User FOREIGN KEY (Username) REFERENCES CW1.PROFILE(Username)
+);
