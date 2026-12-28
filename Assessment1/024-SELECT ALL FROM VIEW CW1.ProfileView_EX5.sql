@@ -1,0 +1,1 @@
+SELECT * FROM CW1.ProfileView;
