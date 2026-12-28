@@ -1,0 +1,10 @@
+CREATE TABLE CW1.CREATEPROFILELOG(
+    CLogID INT IDENTITY(1,1) NOT NULL,
+    Username VARCHAR(40) NOT NULL,
+    FirstName VARCHAR(40),
+    LastName VARCHAR(40),
+    Email VARCHAR(128),
+    Dob DATE,
+    ProfileCreateTime DATETIME DEFAULT GETDATE(),
+    CONSTRAINT pk_CreateProfileLog PRIMARY KEY (CLogID)
+);

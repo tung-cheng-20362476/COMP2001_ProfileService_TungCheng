@@ -8,5 +8,5 @@ VALUES ('Canyon Edge Trail', 'Ada Lovelace'),
        ('Gordale Scar Trail', 'Grace Hopper'),
        ('Landscape Trail', 'Grace Hopper'),
        ('River Bend Trail', 'Grace Hopper'),
-       ('Canyon Edge Trail', 'Jane Smith Johnson'),
+       ('Canyon Edge Trail', 'Jane Johnson'),
        ('Canyon Edge Trail', 'Tim Berners-Lee');

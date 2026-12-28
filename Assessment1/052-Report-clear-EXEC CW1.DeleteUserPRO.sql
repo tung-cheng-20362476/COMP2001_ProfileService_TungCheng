@@ -1,0 +1,1 @@
+EXEC CW1.DeleteUserPRO 'TEST Trigger User';

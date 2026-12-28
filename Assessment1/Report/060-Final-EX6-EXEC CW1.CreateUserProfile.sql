@@ -1,0 +1,1 @@
+EXEC CW1.CreateUserProfile 'TEST CREATE USER 1';
