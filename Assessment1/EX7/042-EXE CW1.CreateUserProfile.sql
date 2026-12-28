@@ -1,0 +1,1 @@
+EXEC CW1.CreateUserProfile @Username = 'TEST TRIGGER User';
